@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-11-30T18:41:37Z,2026-11-30T12:41:05Z,ASTER,short,10,0.4628,0.4723,-2.05,-9.2867,-21.93,6,time_limit
+2026-11-30T19:13:33Z,2026-11-30T13:52:09Z,XMR,short,10,372.4,386.5,-3.79,-16.7781,-39.26,5.4,stop
+2026-11-30T19:37:03Z,2026-11-30T13:36:39Z,WLFI,short,10,0.01285,0.01279,0.47,1.3994,3.27,6,time_limit

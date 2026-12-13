@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-10T03:24:05Z,2026-12-07T16:29:29Z,ZEC,short,10,755.33,811.31,-7.41,-6.4647,-75.51,58.9,stop

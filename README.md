@@ -71,6 +71,17 @@ print(calls.groupby(["market", "signal"]).size())
 
 To test a call, compare its `price` with the price of the same symbol some hours later, which is in the later rows.
 
+## Trades
+
+The same repository keeps every closed trade of JAROT AI and of the paper bots: one CSV per bot and day in `trades/`,
+and a daily summary of all bots in `trades/daily.csv`. Finished days only, times in UTC.
+
+- **JAROT AI** (`trades/jarot-ai/`): real money, the trades of the [track record](https://jarot.ai/track-record/),
+  results after fees. Past results do not promise future ones.
+- **Paper bots** of [jarot.ai/bots](https://jarot.ai/bots/): paper money, no real order.
+
+Columns and notes: [trades/README.md](trades/README.md).
+
 ## Live data
 
 This repository holds the past only. For now:

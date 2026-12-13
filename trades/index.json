@@ -1,0 +1,1192 @@
+{
+ "source": "https://jarot.ai/",
+ "columns": [
+  "closed_utc",
+  "opened_utc",
+  "symbol",
+  "side",
+  "leverage",
+  "entry",
+  "exit",
+  "move_pct",
+  "result_usd",
+  "roe_pct",
+  "held_h",
+  "reason"
+ ],
+ "summary_columns": [
+  "day",
+  "trades",
+  "wins",
+  "losses",
+  "winrate_pct",
+  "result_usd",
+  "best_usd",
+  "worst_usd"
+ ],
+ "daily": "trades/daily.csv",
+ "bots": [
+  {
+   "slug": "jarot-ai",
+   "name": "JAROT AI",
+   "money": "real",
+   "page": "https://jarot.ai/track-record/",
+   "started": "2026-11-10",
+   "summary": "trades/jarot-ai/summary.csv",
+   "columns": [
+    "closed_utc",
+    "opened_utc",
+    "symbol",
+    "side",
+    "leverage",
+    "entry",
+    "exit",
+    "move_pct",
+    "result_usd",
+    "roe_pct",
+    "held_h",
+    "reason",
+    "fees_usd",
+    "by_owner"
+   ],
+   "first_day": "2026-11-10",
+   "last_day": "2026-12-12",
+   "rows": 339,
+   "days": [
+    {
+     "day": "2026-11-10",
+     "file": "trades/jarot-ai/2026/11/2026-11-10.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-11",
+     "file": "trades/jarot-ai/2026/11/2026-11-11.csv",
+     "rows": 18,
+     "complete": true
+    },
+    {
+     "day": "2026-11-12",
+     "file": "trades/jarot-ai/2026/11/2026-11-12.csv",
+     "rows": 17,
+     "complete": true
+    },
+    {
+     "day": "2026-11-13",
+     "file": "trades/jarot-ai/2026/11/2026-11-13.csv",
+     "rows": 19,
+     "complete": true
+    },
+    {
+     "day": "2026-11-14",
+     "file": "trades/jarot-ai/2026/11/2026-11-14.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-11-15",
+     "file": "trades/jarot-ai/2026/11/2026-11-15.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-16",
+     "file": "trades/jarot-ai/2026/11/2026-11-16.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-17",
+     "file": "trades/jarot-ai/2026/11/2026-11-17.csv",
+     "rows": 15,
+     "complete": true
+    },
+    {
+     "day": "2026-11-18",
+     "file": "trades/jarot-ai/2026/11/2026-11-18.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-19",
+     "file": "trades/jarot-ai/2026/11/2026-11-19.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-11-20",
+     "file": "trades/jarot-ai/2026/11/2026-11-20.csv",
+     "rows": 15,
+     "complete": true
+    },
+    {
+     "day": "2026-11-21",
+     "file": "trades/jarot-ai/2026/11/2026-11-21.csv",
+     "rows": 5,
+     "complete": true
+    },
+    {
+     "day": "2026-11-22",
+     "file": "trades/jarot-ai/2026/11/2026-11-22.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-11-23",
+     "file": "trades/jarot-ai/2026/11/2026-11-23.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-24",
+     "file": "trades/jarot-ai/2026/11/2026-11-24.csv",
+     "rows": 10,
+     "complete": true
+    },
+    {
+     "day": "2026-11-25",
+     "file": "trades/jarot-ai/2026/11/2026-11-25.csv",
+     "rows": 23,
+     "complete": true
+    },
+    {
+     "day": "2026-11-26",
+     "file": "trades/jarot-ai/2026/11/2026-11-26.csv",
+     "rows": 8,
+     "complete": true
+    },
+    {
+     "day": "2026-11-27",
+     "file": "trades/jarot-ai/2026/11/2026-11-27.csv",
+     "rows": 11,
+     "complete": true
+    },
+    {
+     "day": "2026-11-28",
+     "file": "trades/jarot-ai/2026/11/2026-11-28.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-11-29",
+     "file": "trades/jarot-ai/2026/11/2026-11-29.csv",
+     "rows": 12,
+     "complete": true
+    },
+    {
+     "day": "2026-11-30",
+     "file": "trades/jarot-ai/2026/11/2026-11-30.csv",
+     "rows": 9,
+     "complete": true
+    },
+    {
+     "day": "2026-12-01",
+     "file": "trades/jarot-ai/2026/12/2026-12-01.csv",
+     "rows": 22,
+     "complete": true
+    },
+    {
+     "day": "2026-12-02",
+     "file": "trades/jarot-ai/2026/12/2026-12-02.csv",
+     "rows": 8,
+     "complete": true
+    },
+    {
+     "day": "2026-12-03",
+     "file": "trades/jarot-ai/2026/12/2026-12-03.csv",
+     "rows": 15,
+     "complete": true
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/jarot-ai/2026/12/2026-12-04.csv",
+     "rows": 34,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/jarot-ai/2026/12/2026-12-05.csv",
+     "rows": 18,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/jarot-ai/2026/12/2026-12-06.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/jarot-ai/2026/12/2026-12-07.csv",
+     "rows": 15,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/jarot-ai/2026/12/2026-12-08.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/jarot-ai/2026/12/2026-12-09.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/jarot-ai/2026/12/2026-12-10.csv",
+     "rows": 5,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/jarot-ai/2026/12/2026-12-11.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/jarot-ai/2026/12/2026-12-12.csv",
+     "rows": 10,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-apex-trade",
+   "name": "QUANTUM APEX BOT",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/quantum-apex-trade/",
+   "started": "2026-11-14",
+   "summary": "trades/quantum-apex-trade/summary.csv",
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-12",
+   "rows": 185,
+   "days": [
+    {
+     "day": "2026-12-04",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-04.csv",
+     "rows": 37,
+     "complete": false
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-05.csv",
+     "rows": 17,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-06.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-07.csv",
+     "rows": 8,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-08.csv",
+     "rows": 18,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-09.csv",
+     "rows": 45,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-10.csv",
+     "rows": 7,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-11.csv",
+     "rows": 32,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-12.csv",
+     "rows": 18,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-trend-rider",
+   "name": "QUANTUM TREND RIDER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/quantum-trend-rider/",
+   "started": "2026-11-15",
+   "summary": "trades/quantum-trend-rider/summary.csv",
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-12",
+   "rows": 188,
+   "days": [
+    {
+     "day": "2026-12-04",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-04.csv",
+     "rows": 29,
+     "complete": false
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-05.csv",
+     "rows": 45,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-06.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-07.csv",
+     "rows": 8,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-08.csv",
+     "rows": 13,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-09.csv",
+     "rows": 36,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-10.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-11.csv",
+     "rows": 29,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-12.csv",
+     "rows": 16,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-breakout-hunter",
+   "name": "QUANTUM BREAKOUT HUNTER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/quantum-breakout-hunter/",
+   "started": "2026-11-15",
+   "summary": "trades/quantum-breakout-hunter/summary.csv",
+   "first_day": "2026-11-15",
+   "last_day": "2026-12-06",
+   "rows": 152,
+   "days": [
+    {
+     "day": "2026-11-15",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-15.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-17",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-17.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-11-20",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-20.csv",
+     "rows": 10,
+     "complete": true
+    },
+    {
+     "day": "2026-11-21",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-21.csv",
+     "rows": 31,
+     "complete": true
+    },
+    {
+     "day": "2026-11-22",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-22.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-11-23",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-23.csv",
+     "rows": 27,
+     "complete": true
+    },
+    {
+     "day": "2026-11-24",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-24.csv",
+     "rows": 7,
+     "complete": true
+    },
+    {
+     "day": "2026-11-25",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-25.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-26",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-26.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-11-28",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-28.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-11-30",
+     "file": "trades/quantum-breakout-hunter/2026/11/2026-11-30.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-01",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-01.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-03",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-03.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-04.csv",
+     "rows": 49,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-05.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-06.csv",
+     "rows": 1,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-scalper-pro",
+   "name": "QUANTUM SCALPER PRO",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/quantum-scalper-pro/",
+   "started": "2026-11-15",
+   "summary": "trades/quantum-scalper-pro/summary.csv",
+   "first_day": "2026-11-23",
+   "last_day": "2026-12-05",
+   "rows": 200,
+   "days": [
+    {
+     "day": "2026-11-23",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-23.csv",
+     "rows": 80,
+     "complete": false
+    },
+    {
+     "day": "2026-11-24",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-24.csv",
+     "rows": 39,
+     "complete": true
+    },
+    {
+     "day": "2026-11-25",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-25.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-11-27",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-27.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-11-28",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-28.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-11-30",
+     "file": "trades/quantum-scalper-pro/2026/11/2026-11-30.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-01",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-01.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-12-02",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-02.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-03",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-03.csv",
+     "rows": 7,
+     "complete": true
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-04.csv",
+     "rows": 50,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-05.csv",
+     "rows": 7,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "quantum-sideways-master",
+   "name": "QUANTUM SIDEWAYS MASTER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/quantum-sideways-master/",
+   "started": "2026-11-15",
+   "summary": "trades/quantum-sideways-master/summary.csv",
+   "first_day": "2026-11-16",
+   "last_day": "2026-12-02",
+   "rows": 29,
+   "days": [
+    {
+     "day": "2026-11-16",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-16.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-11-17",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-17.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-11-19",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-19.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-11-20",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-20.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-11-21",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-21.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-11-22",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-22.csv",
+     "rows": 9,
+     "complete": true
+    },
+    {
+     "day": "2026-11-23",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-23.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-11-24",
+     "file": "trades/quantum-sideways-master/2026/11/2026-11-24.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-12-02",
+     "file": "trades/quantum-sideways-master/2026/12/2026-12-02.csv",
+     "rows": 1,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "singularity-momentum-explosion",
+   "name": "SINGULARITY MOMENTUM EXPLOSION",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/singularity-momentum-explosion/",
+   "started": "2026-11-20",
+   "summary": "trades/singularity-momentum-explosion/summary.csv",
+   "first_day": "2026-12-10",
+   "last_day": "2026-12-12",
+   "rows": 168,
+   "days": [
+    {
+     "day": "2026-12-10",
+     "file": "trades/singularity-momentum-explosion/2026/12/2026-12-10.csv",
+     "rows": 31,
+     "complete": false
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/singularity-momentum-explosion/2026/12/2026-12-11.csv",
+     "rows": 98,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/singularity-momentum-explosion/2026/12/2026-12-12.csv",
+     "rows": 39,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "speedy-pareto",
+   "name": "SPEEDY PARETO",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/speedy-pareto/",
+   "started": "2026-12-11",
+   "summary": "trades/speedy-pareto/summary.csv",
+   "first_day": "2026-12-11",
+   "last_day": "2026-12-12",
+   "rows": 146,
+   "days": [
+    {
+     "day": "2026-12-11",
+     "file": "trades/speedy-pareto/2026/12/2026-12-11.csv",
+     "rows": 48,
+     "complete": false
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/speedy-pareto/2026/12/2026-12-12.csv",
+     "rows": 98,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "yong-jaya",
+   "name": "YONG JAYA",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/yong-jaya/",
+   "started": "2026-11-20",
+   "summary": "trades/yong-jaya/summary.csv",
+   "first_day": "2026-12-11",
+   "last_day": "2026-12-12",
+   "rows": 104,
+   "days": [
+    {
+     "day": "2026-12-11",
+     "file": "trades/yong-jaya/2026/12/2026-12-11.csv",
+     "rows": 4,
+     "complete": false
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/yong-jaya/2026/12/2026-12-12.csv",
+     "rows": 100,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "red-bear-market-defender",
+   "name": "RED BEAR MARKET DEFENDER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/red-bear-market-defender/",
+   "started": "2026-11-20",
+   "summary": "trades/red-bear-market-defender/summary.csv",
+   "first_day": "2026-12-04",
+   "last_day": "2026-12-12",
+   "rows": 190,
+   "days": [
+    {
+     "day": "2026-12-04",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-04.csv",
+     "rows": 112,
+     "complete": false
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-05.csv",
+     "rows": 33,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-06.csv",
+     "rows": 5,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-07.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-11.csv",
+     "rows": 25,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/red-bear-market-defender/2026/12/2026-12-12.csv",
+     "rows": 14,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "lucky-luke-reversal-sniper",
+   "name": "LUCKY LUKE REVERSAL SNIPER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/lucky-luke-reversal-sniper/",
+   "started": "2026-11-20",
+   "summary": "trades/lucky-luke-reversal-sniper/summary.csv",
+   "first_day": "2026-11-21",
+   "last_day": "2026-11-24",
+   "rows": 50,
+   "days": [
+    {
+     "day": "2026-11-21",
+     "file": "trades/lucky-luke-reversal-sniper/2026/11/2026-11-21.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-11-22",
+     "file": "trades/lucky-luke-reversal-sniper/2026/11/2026-11-22.csv",
+     "rows": 13,
+     "complete": true
+    },
+    {
+     "day": "2026-11-23",
+     "file": "trades/lucky-luke-reversal-sniper/2026/11/2026-11-23.csv",
+     "rows": 11,
+     "complete": true
+    },
+    {
+     "day": "2026-11-24",
+     "file": "trades/lucky-luke-reversal-sniper/2026/11/2026-11-24.csv",
+     "rows": 20,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "duduwiwix-altcoin-rotator",
+   "name": "DUDUWIWIX ALTCOIN ROTATOR",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/duduwiwix-altcoin-rotator/",
+   "started": "2026-11-20",
+   "summary": "trades/duduwiwix-altcoin-rotator/summary.csv",
+   "first_day": "2026-11-23",
+   "last_day": "2026-12-12",
+   "rows": 189,
+   "days": [
+    {
+     "day": "2026-11-23",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-23.csv",
+     "rows": 7,
+     "complete": false
+    },
+    {
+     "day": "2026-11-25",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-25.csv",
+     "rows": 26,
+     "complete": true
+    },
+    {
+     "day": "2026-11-26",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-26.csv",
+     "rows": 7,
+     "complete": true
+    },
+    {
+     "day": "2026-11-27",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-27.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-11-29",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-29.csv",
+     "rows": 15,
+     "complete": true
+    },
+    {
+     "day": "2026-11-30",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/11/2026-11-30.csv",
+     "rows": 12,
+     "complete": true
+    },
+    {
+     "day": "2026-12-01",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-01.csv",
+     "rows": 5,
+     "complete": true
+    },
+    {
+     "day": "2026-12-02",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-02.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-12-03",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-03.csv",
+     "rows": 22,
+     "complete": true
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-04.csv",
+     "rows": 23,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-05.csv",
+     "rows": 13,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-06.csv",
+     "rows": 11,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-07.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-08.csv",
+     "rows": 8,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-09.csv",
+     "rows": 13,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-10.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-11.csv",
+     "rows": 11,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-12.csv",
+     "rows": 7,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "floyd-all-weather",
+   "name": "FLOYD ALL WEATHER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/floyd-all-weather/",
+   "started": "2026-11-20",
+   "summary": "trades/floyd-all-weather/summary.csv",
+   "first_day": "2026-12-03",
+   "last_day": "2026-12-12",
+   "rows": 193,
+   "days": [
+    {
+     "day": "2026-12-03",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-03.csv",
+     "rows": 8,
+     "complete": false
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-04.csv",
+     "rows": 81,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-05.csv",
+     "rows": 10,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-06.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-07.csv",
+     "rows": 6,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-08.csv",
+     "rows": 10,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-09.csv",
+     "rows": 30,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-10.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-11.csv",
+     "rows": 29,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-12.csv",
+     "rows": 13,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "emperium-volatility-breaker",
+   "name": "EMPERIUM VOLATILITY BREAKER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/emperium-volatility-breaker/",
+   "started": "2026-11-20",
+   "summary": "trades/emperium-volatility-breaker/summary.csv",
+   "first_day": "2026-12-03",
+   "last_day": "2026-12-12",
+   "rows": 200,
+   "days": [
+    {
+     "day": "2026-12-03",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-03.csv",
+     "rows": 47,
+     "complete": false
+    },
+    {
+     "day": "2026-12-04",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-04.csv",
+     "rows": 81,
+     "complete": true
+    },
+    {
+     "day": "2026-12-05",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-05.csv",
+     "rows": 48,
+     "complete": true
+    },
+    {
+     "day": "2026-12-06",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-06.csv",
+     "rows": 4,
+     "complete": true
+    },
+    {
+     "day": "2026-12-07",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-07.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-08",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-08.csv",
+     "rows": 2,
+     "complete": true
+    },
+    {
+     "day": "2026-12-09",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-09.csv",
+     "rows": 7,
+     "complete": true
+    },
+    {
+     "day": "2026-12-10",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-10.csv",
+     "rows": 3,
+     "complete": true
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-11.csv",
+     "rows": 5,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-12.csv",
+     "rows": 2,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "speedy-pareto-inverter",
+   "name": "SPEEDY PARETO INVERTER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/speedy-pareto-inverter/",
+   "started": "2026-12-11",
+   "summary": "trades/speedy-pareto-inverter/summary.csv",
+   "first_day": "2026-12-11",
+   "last_day": "2026-12-12",
+   "rows": 146,
+   "days": [
+    {
+     "day": "2026-12-11",
+     "file": "trades/speedy-pareto-inverter/2026/12/2026-12-11.csv",
+     "rows": 48,
+     "complete": false
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/speedy-pareto-inverter/2026/12/2026-12-12.csv",
+     "rows": 98,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "fusion-speedy-pareto",
+   "name": "FUSION SPEEDY PARETO",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/fusion-speedy-pareto/",
+   "started": "2026-12-11",
+   "summary": "trades/fusion-speedy-pareto/summary.csv",
+   "first_day": "2026-12-11",
+   "last_day": "2026-12-12",
+   "rows": 73,
+   "days": [
+    {
+     "day": "2026-12-11",
+     "file": "trades/fusion-speedy-pareto/2026/12/2026-12-11.csv",
+     "rows": 1,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/fusion-speedy-pareto/2026/12/2026-12-12.csv",
+     "rows": 72,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "stock-profit-finder",
+   "name": "STOCK PROFIT FINDER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/stock-profit-finder/",
+   "started": "2026-11-26",
+   "summary": "trades/stock-profit-finder/summary.csv",
+   "first_day": "2026-12-10",
+   "last_day": "2026-12-12",
+   "rows": 200,
+   "days": [
+    {
+     "day": "2026-12-10",
+     "file": "trades/stock-profit-finder/2026/12/2026-12-10.csv",
+     "rows": 26,
+     "complete": false
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/stock-profit-finder/2026/12/2026-12-11.csv",
+     "rows": 161,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/stock-profit-finder/2026/12/2026-12-12.csv",
+     "rows": 13,
+     "complete": true
+    }
+   ]
+  },
+  {
+   "slug": "one-dollar-seeker",
+   "name": "ONE DOLLAR SEEKER",
+   "money": "paper",
+   "page": "https://jarot.ai/bots/one-dollar-seeker/",
+   "started": "2026-12-02",
+   "summary": "trades/one-dollar-seeker/summary.csv",
+   "first_day": "2026-12-10",
+   "last_day": "2026-12-12",
+   "rows": 171,
+   "days": [
+    {
+     "day": "2026-12-10",
+     "file": "trades/one-dollar-seeker/2026/12/2026-12-10.csv",
+     "rows": 46,
+     "complete": false
+    },
+    {
+     "day": "2026-12-11",
+     "file": "trades/one-dollar-seeker/2026/12/2026-12-11.csv",
+     "rows": 93,
+     "complete": true
+    },
+    {
+     "day": "2026-12-12",
+     "file": "trades/one-dollar-seeker/2026/12/2026-12-12.csv",
+     "rows": 32,
+     "complete": true
+    }
+   ]
+  }
+ ]
+}

@@ -11,6 +11,7 @@
  ],
  "first_day": "2026-11-06",
  "last_day": "2026-12-12",
+ "trades": "trades/index.json",
  "days": [
   {
    "day": "2026-11-06",

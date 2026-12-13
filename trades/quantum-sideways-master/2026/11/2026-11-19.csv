@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-11-19T18:29:39Z,2026-11-19T11:36:37Z,AVAX,short,10,7.136,7.084,0.73,2.6956,12.12,6.9,stop

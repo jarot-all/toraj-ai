@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-11-30T20:41:05Z,2026-11-30T13:36:40Z,WLFI,short,10,0.01284,0.01333,-3.82,-19.8878,-39.56,7.1,stop

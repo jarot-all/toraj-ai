@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-06T07:18:13Z,2026-12-05T16:52:45Z,NIGHT,short,10,0.04399,0.04366,0.75,1.4141,6.1,14.4,stop
+2026-12-06T07:30:10Z,2026-12-06T03:38:55Z,XMR,short,10,257.37,267.07,-3.77,-9.0106,-39.09,3.9,stop
+2026-12-06T12:39:05Z,2026-12-06T07:18:14Z,NIGHT,short,10,0.04365,0.04529,-3.76,-8.9909,-38.97,5.3,stop

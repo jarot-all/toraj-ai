@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-11T23:54:53Z,2026-12-11T22:10:43Z,DOT,long,10,0.5365,0.54375,1.35,4.9967,14.91,1.7,target

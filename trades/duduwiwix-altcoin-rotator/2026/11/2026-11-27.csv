@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-11-27T11:23:17Z,2026-11-25T16:22:09Z,TRX,short,10,0.30332,0.30639,-1.01,-4.2142,-11.52,43,stop
+2026-11-27T14:02:25Z,2026-11-24T14:02:05Z,AVAX,short,10,6.61,6.779,-2.56,-7.237,-26.97,72,time_limit
+2026-11-27T14:02:25Z,2026-11-24T14:02:05Z,AAVE,short,10,94.55,96.62,-2.19,-3.7243,-23.29,72,time_limit

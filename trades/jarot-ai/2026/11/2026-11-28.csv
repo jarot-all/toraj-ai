@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason,fees_usd,by_owner
+2026-11-28T04:32:17Z,2026-11-28T03:01:16Z,WLFI,short,,0.03476,0.03175,8.66,6.79,,1.52,,0.0157,
+2026-11-28T05:22:16Z,2026-11-27T05:20:17Z,HYUNDAI,long,,201.91,200.8516058,-0.52,-1.67,,24.03,,0.2207,
+2026-11-28T06:29:16Z,2026-11-27T19:07:16Z,XMR,short,,402.55,430.810398,-7.02,-5.76,,11.37,,0.0838,

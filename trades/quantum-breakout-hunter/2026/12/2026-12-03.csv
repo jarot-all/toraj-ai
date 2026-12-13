@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-03T02:19:22Z,2026-12-01T02:18:34Z,TRX,short,10,0.28603,0.29101,-1.74,-9.2524,-18.81,48,time_limit
+2026-12-03T07:22:19Z,2026-12-03T06:37:11Z,ASTER,short,10,0.4408,0.4102,6.94,16.6504,68.02,0.8,target
+2026-12-03T12:09:54Z,2026-12-03T05:21:57Z,ETC,short,10,5.459,5.09,6.76,16.189,66.19,6.8,target

@@ -1,0 +1,5 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason,fees_usd,by_owner
+2026-12-11T09:19:16Z,2026-12-10T16:12:16Z,SOL,short,,59.23,57.05,3.68,0.71,,17.12,,0.0133,closed
+2026-12-11T09:19:25Z,2026-12-10T16:12:37Z,BNB,short,,443.89,440.43,0.78,0.16,,17.11,,0.0155,closed
+2026-12-11T09:19:34Z,2026-12-10T16:12:55Z,NEAR,short,,2.708,2.591,4.32,0.46,,17.11,,0.0106,closed
+2026-12-11T20:23:20Z,2026-12-11T18:50:01Z,LTC,long,,40.38,38.29,-5.18,-2,,1.56,,0.037,opened
