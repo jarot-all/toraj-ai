@@ -1,0 +1,67 @@
+# Checks from outside that jarot.ai answers and that its public data is fresh.
+# A failed run means: the site could not be reached, its status file stopped being rewritten, or a data set is too old.
+name: Site probe
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/probe.yml"]
+
+permissions: {}
+
+concurrency:
+  group: site-probe
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE: https://jarot.ai
+      MAX_AGE: "900"
+    steps:
+      - name: The site answers
+        run: |
+          for try in 1 2 3; do
+            code=$(curl -s -o /dev/null -m 20 -A "site-probe" -w '%{http_code}' "$SITE/healthz" || true)
+            echo "try $try: /healthz answered $code"
+            [ "$code" = "200" ] && exit 0
+            sleep 30
+          done
+          echo "::error::$SITE/healthz did not answer 200 in three tries"
+          exit 1
+      - name: The public data is fresh
+        run: |
+          for try in 1 2 3; do
+            if curl -s -f -m 20 -A "site-probe" -o status.json "$SITE/status.json"; then
+              if python3 - <<'PY'
+          import calendar, json, os, sys, time
+          limit = int(os.environ["MAX_AGE"])
+          try:
+              d = json.load(open("status.json"))
+              written = calendar.timegm(time.strptime(d["time_utc"], "%Y-%m-%dT%H:%M:%SZ"))
+              ages = dict(d["ages"])
+          except Exception as e:
+              print("status file not readable:", repr(e))
+              sys.exit(1)
+          stale = int(time.time() - written)
+          print("ok:", d.get("ok"), "| status file written", stale, "s ago | ages in seconds:", ages)
+          bad = [f"{k} {v} s" for k, v in ages.items() if not 0 <= v <= limit]
+          if not -120 <= stale <= limit:
+              bad.append(f"status file {stale} s")
+          if bad or d.get("ok") is not True:
+              print("too old or not ok:", ", ".join(bad) or "ok is false")
+              sys.exit(1)
+          PY
+              then exit 0; fi
+            else
+              echo "try $try: /status.json could not be fetched"
+            fi
+            sleep 30
+          done
+          echo "::error::$SITE/status.json is unreachable, stale or reports a problem"
+          exit 1
