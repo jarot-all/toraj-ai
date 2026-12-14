@@ -10,7 +10,7 @@
   "price"
  ],
  "first_day": "2026-11-06",
- "last_day": "2026-12-12",
+ "last_day": "2026-12-13",
  "trades": "trades/index.json",
  "days": [
   {
@@ -196,6 +196,11 @@
   {
    "day": "2026-12-12",
    "file": "signals/2026/12/2026-12-12.csv",
+   "rows": 1680
+  },
+  {
+   "day": "2026-12-13",
+   "file": "signals/2026/12/2026-12-13.csv",
    "rows": 1680
   }
  ]
