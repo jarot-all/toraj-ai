@@ -82,6 +82,11 @@ and a daily summary of all bots in `trades/daily.csv`. Finished days only, times
 
 Columns and notes: [trades/README.md](trades/README.md).
 
+## News headlines
+
+Positive and negative headlines for coins and stocks, one CSV per finished day in `news/`. Neutral headlines are not
+kept. Columns and notes: [news/README.md](news/README.md).
+
 ## Live data
 
 This repository holds the past only. For now:

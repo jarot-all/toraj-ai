@@ -1,0 +1,21 @@
+{
+ "source": "https://jarot.ai/crypto-news/",
+ "columns": [
+  "time_utc",
+  "group",
+  "symbol",
+  "title",
+  "source",
+  "link",
+  "sentiment"
+ ],
+ "first_day": "2026-12-13",
+ "last_day": "2026-12-13",
+ "days": [
+  {
+   "day": "2026-12-13",
+   "file": "news/2026/12/2026-12-13.csv",
+   "rows": 5
+  }
+ ]
+}
