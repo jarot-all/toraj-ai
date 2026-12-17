@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-16T17:00:01Z,2026-12-15T15:10:43Z,GRAM,short,10,0.709,0.7028,0.87,2.3172,7.34,25.8,stop
+2026-12-16T18:51:14Z,2026-12-15T17:05:12Z,ATOM,short,10,0.918,0.91,0.87,2.304,7.31,25.8,stop
+2026-12-16T22:32:28Z,2026-12-16T16:31:57Z,ETH,short,10,1309.34,1359.06,-3.8,-12.1435,-39.37,6,stop
