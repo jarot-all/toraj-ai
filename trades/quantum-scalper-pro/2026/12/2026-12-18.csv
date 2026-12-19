@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-18T15:50:51Z,2026-12-18T09:50:17Z,BCH,short,10,174.15,175.53,-0.79,-2.5075,-9.32,6,time_limit
+2026-12-18T16:16:36Z,2026-12-18T13:32:46Z,INJ,short,10,4.694,4.872,-3.79,-10.5681,-39.32,2.7,stop
+2026-12-18T16:28:19Z,2026-12-18T13:26:34Z,SOL,short,10,54.83,56.89,-3.76,-10.4769,-38.97,3,stop

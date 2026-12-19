@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-18T11:06:59Z,2026-12-18T02:43:54Z,ETH,short,10,1415.89,1446.36,-2.15,-11.0933,-22.92,8.4,stop
+2026-12-18T14:46:32Z,2026-12-18T02:43:54Z,SOL,short,10,55.14,56.1,-1.74,-10.8375,-18.81,12,stop
+2026-12-18T14:48:20Z,2026-12-18T00:22:53Z,NEAR,short,10,2.259,2.31,-2.26,-10.7784,-23.98,14.4,stop
