@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-19T07:51:46Z,2026-12-19T01:51:23Z,PAXG,short,10,3634.68,3633.66,0.03,-0.2974,-1.12,6,time_limit
