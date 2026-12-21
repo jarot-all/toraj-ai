@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-20T03:31:16Z,2026-12-19T03:31:15Z,BZ,long,10,88.21,88.15,-0.07,-1.9746,-2.08,24,time_limit
