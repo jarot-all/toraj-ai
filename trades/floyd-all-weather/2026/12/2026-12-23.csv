@@ -1,0 +1,2 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-23T03:02:15Z,2026-12-20T03:01:36Z,XAUT,short,10,3639.28,3590.11,1.35,2.1003,12.11,72,time_limit
