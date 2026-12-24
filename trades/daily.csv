@@ -135,7 +135,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-12,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,14,6,8,42.9,-59.79,19.54,-11.3
 2026-12-12,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,39,11,28,28.2,-184.31,13.56,-12.09
 2026-12-12,SPEEDY PARETO,speedy-pareto,paper,98,29,69,29.6,-316.06,11.71,-11.56
-2026-12-12,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,98,69,29,70.4,316.06,11.56,-11.71
+2026-12-12,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,98,65,33,66.3,142.05,10.18,-13.15
 2026-12-12,STOCK PROFIT FINDER,stock-profit-finder,paper,13,3,10,23.1,-15.9,7.24,-5.1
 2026-12-12,YONG JAYA,yong-jaya,paper,100,37,63,37,-14.88,0.58,-0.64
 2026-12-13,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,11,1,10,9.1,-57.33,0.87,-6.63
@@ -148,7 +148,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-13,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,10,0,10,0,-112.48,-11.13,-11.33
 2026-12-13,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,47,9,38,19.1,-233.26,10.88,-9.08
 2026-12-13,SPEEDY PARETO,speedy-pareto,paper,70,15,55,21.4,-239.23,8.62,-9.29
-2026-12-13,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,70,55,15,78.6,239.23,9.29,-8.62
+2026-12-13,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,70,50,20,71.4,106.84,6.89,-11.18
 2026-12-13,YONG JAYA,yong-jaya,paper,114,33,81,28.9,-14.37,0.75,-0.7
 2026-12-14,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,1,1,0,100,0.99,0.99,0.99
 2026-12-14,EMPERIUM VOLATILITY BREAKER,emperium-volatility-breaker,paper,29,27,2,93.1,338,19.1,-10.23
@@ -161,7 +161,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-14,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,10,9,1,90,133.5,19.17,-11.19
 2026-12-14,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,85,58,27,68.2,211.14,11.09,-8.58
 2026-12-14,SPEEDY PARETO,speedy-pareto,paper,161,111,50,68.9,394.96,9.37,-9.53
-2026-12-14,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,161,50,111,31.1,-394.96,9.53,-9.37
+2026-12-14,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,161,48,113,29.8,-603.07,7.73,-11.33
 2026-12-14,STOCK PROFIT FINDER,stock-profit-finder,paper,97,36,61,37.1,-85.07,6.48,-5.3
 2026-12-14,YONG JAYA,yong-jaya,paper,323,153,170,47.4,-11.36,0.53,-0.38
 2026-12-15,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,14,8,6,57.1,7.54,9.13,-5.36
@@ -177,7 +177,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-15,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,25,7,18,28,-129.28,19.23,-11.85
 2026-12-15,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,61,28,33,45.9,-155.55,11.8,-7.74
 2026-12-15,SPEEDY PARETO,speedy-pareto,paper,155,57,98,36.8,-286.61,9.67,-10.71
-2026-12-15,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,155,98,57,63.2,286.61,10.71,-9.67
+2026-12-15,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,155,97,58,62.6,90.3,8.38,-11.91
 2026-12-15,STOCK PROFIT FINDER,stock-profit-finder,paper,122,71,51,58.2,1.24,12.42,-5.75
 2026-12-15,YONG JAYA,yong-jaya,paper,202,78,124,38.6,-13.46,0.37,-0.36
 2026-12-16,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,1,1,0,100,1.01,1.01,1.01
@@ -193,7 +193,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-16,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,15,11,4,73.3,-2.92,17.28,-10.9
 2026-12-16,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,92,47,45,51.1,-99.48,11.32,-6.94
 2026-12-16,SPEEDY PARETO,speedy-pareto,paper,167,82,85,49.1,-34.4,8.66,-9.36
-2026-12-16,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,167,85,82,50.9,34.4,9.36,-8.66
+2026-12-16,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,167,83,84,49.7,-158.25,7.74,-12.56
 2026-12-16,STOCK PROFIT FINDER,stock-profit-finder,paper,180,86,94,47.8,-68.14,6.26,-5.38
 2026-12-16,YONG JAYA,yong-jaya,paper,268,117,151,43.7,-8.55,0.26,-0.24
 2026-12-17,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,1,1,0,100,1,1,1
@@ -209,7 +209,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-17,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,23,6,17,26.1,-165.87,2.07,-11.25
 2026-12-17,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,7,2,5,28.6,-11.57,9.35,-6.22
 2026-12-17,SPEEDY PARETO,speedy-pareto,paper,48,7,41,14.6,-238.03,8.72,-8.86
-2026-12-17,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,48,41,7,85.4,238.03,8.86,-8.72
+2026-12-17,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,48,41,7,85.4,163.85,7.61,-12.65
 2026-12-17,STOCK PROFIT FINDER,stock-profit-finder,paper,147,106,41,72.1,198.51,6.76,-5.42
 2026-12-17,YONG JAYA,yong-jaya,paper,77,44,33,57.1,1.23,0.2,-0.17
 2026-12-18,EMPERIUM VOLATILITY BREAKER,emperium-volatility-breaker,paper,3,0,3,0,-32.71,-10.78,-11.09
@@ -223,7 +223,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-18,QUANTUM TREND RIDER,quantum-trend-rider,paper,10,1,9,10,-65.67,1.39,-7.75
 2026-12-18,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,50,16,34,32,-125.99,9.18,-6.52
 2026-12-18,SPEEDY PARETO,speedy-pareto,paper,83,34,49,41,-86.68,6.27,-7.3
-2026-12-18,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,83,49,34,59,86.68,7.3,-6.27
+2026-12-18,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,83,49,34,59,-2.3,5.53,-9.24
 2026-12-18,STOCK PROFIT FINDER,stock-profit-finder,paper,101,47,54,46.5,2.53,7.09,-5.96
 2026-12-18,YONG JAYA,yong-jaya,paper,11,0,11,0,-0.81,-0,-0.16
 2026-12-19,FLOYD ALL WEATHER,floyd-all-weather,paper,3,1,2,33.3,-13.59,0.69,-7.23
@@ -235,7 +235,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-19,QUANTUM TREND RIDER,quantum-trend-rider,paper,2,0,2,0,-14.83,-7.38,-7.46
 2026-12-19,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,7,2,5,28.6,-25.76,0.91,-5.61
 2026-12-19,SPEEDY PARETO,speedy-pareto,paper,103,35,68,34,-176.67,11.78,-11.99
-2026-12-19,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,102,67,35,65.7,173.5,11.99,-11.78
+2026-12-19,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,102,62,40,60.8,21.76,9.48,-14.84
 2026-12-19,STOCK PROFIT FINDER,stock-profit-finder,paper,46,28,18,60.9,15.89,3.55,-3.95
 2026-12-19,YONG JAYA,yong-jaya,paper,43,16,27,37.2,-66.33,15.76,-13.44
 2026-12-20,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,1,0,1,0,-5.53,-5.53,-5.53
@@ -247,7 +247,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-20,RED BEAR MARKET DEFENDER,red-bear-market-defender,paper,2,2,0,100,1.89,1.27,0.61
 2026-12-20,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,42,33,9,78.6,11.67,8.15,-5.64
 2026-12-20,SPEEDY PARETO,speedy-pareto,paper,231,75,156,32.5,-624.02,13.09,-13.85
-2026-12-20,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,231,156,75,67.5,624.02,13.85,-13.09
+2026-12-20,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,231,144,87,62.3,253.47,11.28,-16.16
 2026-12-20,STOCK PROFIT FINDER,stock-profit-finder,paper,1,0,1,0,-1.97,-1.97,-1.97
 2026-12-20,YONG JAYA,yong-jaya,paper,70,34,36,48.6,-47.23,16.04,-15.59
 2026-12-21,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,8,7,1,87.5,40.47,8.91,-5.37
@@ -261,7 +261,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-21,QUANTUM TREND RIDER,quantum-trend-rider,paper,5,5,0,100,49.18,12.18,1.31
 2026-12-21,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,57,41,16,71.9,106.15,9.3,-6.28
 2026-12-21,SPEEDY PARETO,speedy-pareto,paper,143,88,55,61.5,334.96,19.62,-21.6
-2026-12-21,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,143,55,88,38.5,-334.96,21.6,-19.62
+2026-12-21,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,143,51,92,35.7,-642.14,17.24,-22.77
 2026-12-21,STOCK PROFIT FINDER,stock-profit-finder,paper,144,89,55,61.8,-243.2,7.66,-20.08
 2026-12-21,YONG JAYA,yong-jaya,paper,38,11,27,28.9,-78.49,11.27,-12.39
 2026-12-22,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,24,12,12,50,-30.55,8.92,-5.7
@@ -276,7 +276,7 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-22,QUANTUM TREND RIDER,quantum-trend-rider,paper,26,12,14,46.2,-55.9,12.28,-7.93
 2026-12-22,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,34,14,20,41.2,-87.97,8.72,-6.62
 2026-12-22,SPEEDY PARETO,speedy-pareto,paper,270,143,127,53,-50.28,21.45,-20.43
-2026-12-22,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,270,127,143,47,50.28,20.43,-21.45
+2026-12-22,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,270,127,143,47,-640.8,17.85,-30.11
 2026-12-22,STOCK PROFIT FINDER,stock-profit-finder,paper,174,106,68,60.9,-257.37,10.55,-20.11
 2026-12-22,YONG JAYA,yong-jaya,paper,69,23,46,33.3,-160.05,13.14,-12.71
 2026-12-23,DUDUWIWIX ALTCOIN ROTATOR,duduwiwix-altcoin-rotator,paper,2,0,2,0,-10.54,-5.2,-5.34
@@ -288,6 +288,6 @@ day,bot,slug,money,trades,wins,losses,winrate_pct,result_usd,best_usd,worst_usd
 2026-12-23,QUANTUM BREAKOUT HUNTER,quantum-breakout-hunter,paper,1,0,1,0,-0.48,-0.48,-0.48
 2026-12-23,SINGULARITY MOMENTUM EXPLOSION,singularity-momentum-explosion,paper,15,6,9,40,-28.9,8.36,-5.67
 2026-12-23,SPEEDY PARETO,speedy-pareto,paper,174,52,122,29.9,-941.5,20.44,-19.41
-2026-12-23,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,174,122,52,70.1,690.33,19.41,-27.38
+2026-12-23,SPEEDY PARETO INVERTER,speedy-pareto-inverter,paper,174,122,52,70.1,535.77,17.78,-29.12
 2026-12-23,STOCK PROFIT FINDER,stock-profit-finder,paper,124,85,39,68.5,-45.03,6.93,-15.64
 2026-12-23,YONG JAYA,yong-jaya,paper,32,10,22,31.2,-69.27,13.07,-11.51
