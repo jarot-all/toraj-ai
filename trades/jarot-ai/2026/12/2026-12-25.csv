@@ -1,0 +1,5 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason,fees_usd,by_owner
+2026-12-25T13:01:46Z,2026-12-24T18:32:49Z,BNB,long,,462.28,468.1802506,1.28,21.31,,18.48,,,opened
+2026-12-25T13:48:16Z,2026-12-24T19:15:22Z,SKHYNIX,short,,875.57,873.41,0.25,1.79,,18.55,,,opened
+2026-12-25T14:35:16Z,2026-12-25T13:51:45Z,MSTR,short,,66.37,66.01759064,0.53,14.45,,0.73,,,opened
+2026-12-25T15:14:46Z,2026-12-25T13:53:40Z,BTC,long,,49744.5,49204,-1.09,-20.65,,1.35,,,opened

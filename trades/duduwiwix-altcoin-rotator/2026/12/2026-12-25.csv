@@ -1,0 +1,3 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-25T05:06:41Z,2026-12-24T20:04:11Z,1000SHIB,short,10,0.003168,0.003241,-2.3,-5.312,-24.46,9,stop
+2026-12-25T22:03:22Z,2026-12-25T21:14:11Z,LTC,short,10,41.42,42.3,-2.12,-5.3165,-22.65,0.8,stop
