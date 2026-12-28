@@ -1,0 +1,3 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-27T17:58:56Z,2026-12-26T21:00:25Z,1000PEPE,short,10,0.0038677,0.0038446,0.6,0.5264,2.99,21,stop
+2026-12-27T23:26:22Z,2026-12-25T14:02:24Z,ONDO,short,10,0.1604,0.1495,6.8,11.384,64.64,57.4,target
