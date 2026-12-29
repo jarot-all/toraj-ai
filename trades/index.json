@@ -50,8 +50,8 @@
     "by_owner"
    ],
    "first_day": "2026-11-10",
-   "last_day": "2026-12-27",
-   "rows": 1128,
+   "last_day": "2026-12-28",
+   "rows": 1213,
    "days": [
     {
      "day": "2026-11-10",
@@ -340,6 +340,12 @@
      "file": "trades/jarot-ai/2026/12/2026-12-27.csv",
      "rows": 46,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/jarot-ai/2026/12/2026-12-28.csv",
+     "rows": 85,
+     "complete": true
     }
    ]
   },
@@ -351,8 +357,8 @@
    "started": "2026-11-14",
    "summary": "trades/quantum-apex-trade/summary.csv",
    "first_day": "2026-12-04",
-   "last_day": "2026-12-27",
-   "rows": 328,
+   "last_day": "2026-12-28",
+   "rows": 340,
    "days": [
     {
      "day": "2026-12-04",
@@ -479,6 +485,12 @@
      "file": "trades/quantum-apex-trade/2026/12/2026-12-27.csv",
      "rows": 3,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/quantum-apex-trade/2026/12/2026-12-28.csv",
+     "rows": 12,
+     "complete": true
     }
    ]
   },
@@ -490,8 +502,8 @@
    "started": "2026-11-15",
    "summary": "trades/quantum-trend-rider/summary.csv",
    "first_day": "2026-12-04",
-   "last_day": "2026-12-27",
-   "rows": 349,
+   "last_day": "2026-12-28",
+   "rows": 360,
    "days": [
     {
      "day": "2026-12-04",
@@ -618,6 +630,12 @@
      "file": "trades/quantum-trend-rider/2026/12/2026-12-27.csv",
      "rows": 2,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/quantum-trend-rider/2026/12/2026-12-28.csv",
+     "rows": 11,
+     "complete": true
     }
    ]
   },
@@ -629,8 +647,8 @@
    "started": "2026-11-15",
    "summary": "trades/quantum-breakout-hunter/summary.csv",
    "first_day": "2026-11-15",
-   "last_day": "2026-12-23",
-   "rows": 171,
+   "last_day": "2026-12-28",
+   "rows": 173,
    "days": [
     {
      "day": "2026-11-15",
@@ -763,6 +781,12 @@
      "file": "trades/quantum-breakout-hunter/2026/12/2026-12-23.csv",
      "rows": 1,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/quantum-breakout-hunter/2026/12/2026-12-28.csv",
+     "rows": 2,
+     "complete": true
     }
    ]
   },
@@ -774,8 +798,8 @@
    "started": "2026-11-15",
    "summary": "trades/quantum-scalper-pro/summary.csv",
    "first_day": "2026-11-23",
-   "last_day": "2026-12-27",
-   "rows": 263,
+   "last_day": "2026-12-28",
+   "rows": 277,
    "days": [
     {
      "day": "2026-11-23",
@@ -896,6 +920,12 @@
      "file": "trades/quantum-scalper-pro/2026/12/2026-12-27.csv",
      "rows": 1,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/quantum-scalper-pro/2026/12/2026-12-28.csv",
+     "rows": 14,
+     "complete": true
     }
    ]
   },
@@ -974,8 +1004,8 @@
    "started": "2026-11-20",
    "summary": "trades/singularity-momentum-explosion/summary.csv",
    "first_day": "2026-12-10",
-   "last_day": "2026-12-27",
-   "rows": 740,
+   "last_day": "2026-12-28",
+   "rows": 781,
    "days": [
     {
      "day": "2026-12-10",
@@ -1084,6 +1114,12 @@
      "file": "trades/singularity-momentum-explosion/2026/12/2026-12-27.csv",
      "rows": 21,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/singularity-momentum-explosion/2026/12/2026-12-28.csv",
+     "rows": 41,
+     "complete": true
     }
    ]
   },
@@ -1095,8 +1131,8 @@
    "started": "2026-12-25",
    "summary": "trades/speedy-pareto/summary.csv",
    "first_day": "2026-12-11",
-   "last_day": "2026-12-27",
-   "rows": 2297,
+   "last_day": "2026-12-28",
+   "rows": 2464,
    "days": [
     {
      "day": "2026-12-11",
@@ -1199,6 +1235,12 @@
      "file": "trades/speedy-pareto/2026/12/2026-12-27.csv",
      "rows": 175,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/speedy-pareto/2026/12/2026-12-28.csv",
+     "rows": 167,
+     "complete": true
     }
    ]
   },
@@ -1210,8 +1252,8 @@
    "started": "2026-11-20",
    "summary": "trades/yong-jaya/summary.csv",
    "first_day": "2026-12-11",
-   "last_day": "2026-12-27",
-   "rows": 1513,
+   "last_day": "2026-12-28",
+   "rows": 1542,
    "days": [
     {
      "day": "2026-12-11",
@@ -1313,6 +1355,12 @@
      "day": "2026-12-27",
      "file": "trades/yong-jaya/2026/12/2026-12-27.csv",
      "rows": 58,
+     "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/yong-jaya/2026/12/2026-12-28.csv",
+     "rows": 29,
      "complete": true
     }
    ]
@@ -1447,8 +1495,8 @@
    "started": "2026-11-20",
    "summary": "trades/duduwiwix-altcoin-rotator/summary.csv",
    "first_day": "2026-11-23",
-   "last_day": "2026-12-27",
-   "rows": 260,
+   "last_day": "2026-12-28",
+   "rows": 270,
    "days": [
     {
      "day": "2026-11-23",
@@ -1629,6 +1677,12 @@
      "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-27.csv",
      "rows": 4,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/duduwiwix-altcoin-rotator/2026/12/2026-12-28.csv",
+     "rows": 10,
+     "complete": true
     }
    ]
   },
@@ -1640,8 +1694,8 @@
    "started": "2026-11-20",
    "summary": "trades/floyd-all-weather/summary.csv",
    "first_day": "2026-12-03",
-   "last_day": "2026-12-27",
-   "rows": 316,
+   "last_day": "2026-12-28",
+   "rows": 325,
    "days": [
     {
      "day": "2026-12-03",
@@ -1774,6 +1828,12 @@
      "file": "trades/floyd-all-weather/2026/12/2026-12-27.csv",
      "rows": 2,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/floyd-all-weather/2026/12/2026-12-28.csv",
+     "rows": 9,
+     "complete": true
     }
    ]
   },
@@ -1785,8 +1845,8 @@
    "started": "2026-11-20",
    "summary": "trades/emperium-volatility-breaker/summary.csv",
    "first_day": "2026-12-03",
-   "last_day": "2026-12-27",
-   "rows": 348,
+   "last_day": "2026-12-28",
+   "rows": 385,
    "days": [
     {
      "day": "2026-12-03",
@@ -1925,6 +1985,12 @@
      "file": "trades/emperium-volatility-breaker/2026/12/2026-12-27.csv",
      "rows": 14,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/emperium-volatility-breaker/2026/12/2026-12-28.csv",
+     "rows": 37,
+     "complete": true
     }
    ]
   },
@@ -1936,8 +2002,8 @@
    "started": "2026-12-25",
    "summary": "trades/speedy-pareto-inverter/summary.csv",
    "first_day": "2026-12-11",
-   "last_day": "2026-12-27",
-   "rows": 2293,
+   "last_day": "2026-12-28",
+   "rows": 2441,
    "days": [
     {
      "day": "2026-12-11",
@@ -2040,6 +2106,12 @@
      "file": "trades/speedy-pareto-inverter/2026/12/2026-12-27.csv",
      "rows": 175,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/speedy-pareto-inverter/2026/12/2026-12-28.csv",
+     "rows": 148,
+     "complete": true
     }
    ]
   },
@@ -2051,8 +2123,8 @@
    "started": "2026-12-25",
    "summary": "trades/fusion-speedy-pareto/summary.csv",
    "first_day": "2026-12-11",
-   "last_day": "2026-12-27",
-   "rows": 2207,
+   "last_day": "2026-12-28",
+   "rows": 2361,
    "days": [
     {
      "day": "2026-12-11",
@@ -2155,6 +2227,12 @@
      "file": "trades/fusion-speedy-pareto/2026/12/2026-12-27.csv",
      "rows": 175,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/fusion-speedy-pareto/2026/12/2026-12-28.csv",
+     "rows": 154,
+     "complete": true
     }
    ]
   },
@@ -2166,8 +2244,8 @@
    "started": "2026-11-26",
    "summary": "trades/stock-profit-finder/summary.csv",
    "first_day": "2026-12-10",
-   "last_day": "2026-12-26",
-   "rows": 1474,
+   "last_day": "2026-12-28",
+   "rows": 1586,
    "days": [
     {
      "day": "2026-12-10",
@@ -2264,6 +2342,12 @@
      "file": "trades/stock-profit-finder/2026/12/2026-12-26.csv",
      "rows": 1,
      "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/stock-profit-finder/2026/12/2026-12-28.csv",
+     "rows": 112,
+     "complete": true
     }
    ]
   },
@@ -2275,8 +2359,8 @@
    "started": "2026-12-02",
    "summary": "trades/one-dollar-seeker/summary.csv",
    "first_day": "2026-12-10",
-   "last_day": "2026-12-27",
-   "rows": 1517,
+   "last_day": "2026-12-28",
+   "rows": 1618,
    "days": [
     {
      "day": "2026-12-10",
@@ -2384,6 +2468,12 @@
      "day": "2026-12-27",
      "file": "trades/one-dollar-seeker/2026/12/2026-12-27.csv",
      "rows": 69,
+     "complete": true
+    },
+    {
+     "day": "2026-12-28",
+     "file": "trades/one-dollar-seeker/2026/12/2026-12-28.csv",
+     "rows": 101,
      "complete": true
     }
    ]
