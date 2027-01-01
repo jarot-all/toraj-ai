@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-31T00:26:01Z,2026-12-28T07:07:10Z,AVAX,short,10,5.57,5.704,-2.41,-5.2406,-25.43,65.3,stop
+2026-12-31T00:50:46Z,2026-12-30T17:37:10Z,QNT,short,10,112.37,115.54,-2.82,-4.9762,-29.52,7.2,stop
+2026-12-31T00:55:09Z,2026-12-30T18:12:11Z,1000SHIB,short,10,0.003012,0.00308,-2.26,-5.1872,-24.1,6.7,stop

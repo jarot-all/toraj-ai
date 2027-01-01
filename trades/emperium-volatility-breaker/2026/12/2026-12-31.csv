@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2026-12-31T19:22:20Z,2026-12-31T17:34:11Z,SKY,short,10,0.04245,0.04223,0.52,1.8928,3.78,1.8,stop
+2026-12-31T19:38:09Z,2026-12-31T15:31:10Z,WLD,short,10,0.2307,0.2292,0.65,1.4756,5.06,4.1,stop
+2026-12-31T21:30:11Z,2026-12-31T16:25:11Z,ETC,short,10,4.702,4.675,0.57,1.9503,4.34,5.1,stop
