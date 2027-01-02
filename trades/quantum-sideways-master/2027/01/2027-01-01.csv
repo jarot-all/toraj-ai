@@ -1,0 +1,4 @@
+closed_utc,opened_utc,symbol,side,leverage,entry,exit,move_pct,result_usd,roe_pct,held_h,reason
+2027-01-01T16:32:01Z,2027-01-01T12:01:36Z,LIT,short,10,2.4227,2.5142,-3.78,-10.1972,-39.12,4.5,stop
+2027-01-01T22:42:59Z,2027-01-01T11:25:34Z,ARB,short,10,0.09625,0.08971,6.79,17.3788,66.64,11.3,target
+2027-01-01T22:43:05Z,2027-01-01T11:07:32Z,DOGE,short,10,0.04663,0.04348,6.76,17.2629,66.18,11.6,target
